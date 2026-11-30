@@ -5,15 +5,6 @@
 
 **[heettshahh.com](https://heettshahh.com)** · [LinkedIn](https://linkedin.com/in/heettshahh)
 
-### Now
-
-Software Developer at IBM, building agentic AI for IBM Z operations. I shipped the platform's ServiceNow skill (incident, change-request, and CMDB lifecycle) and the ground-truth evaluation harness that grades agent output against live ServiceNow state before every release.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/chips-dark.svg">
-  <img alt="81% to 94% acceptance pass rate; 13 tools and 25 routing workflows; 75-case benchmark gating each release; 6,000+ configuration items in scope" src=".github/readme/chips-light.svg" width="100%">
-</picture>
-
 ### Selected work
 
 <p align="center">
