@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
-  <img alt="Heet Shah, Software Developer at IBM. I build agents that act through real tools, and the evaluation that decides whether they ship." src=".github/readme/hero-light.svg" width="100%">
+  <img alt="Heet Shah, Software Developer at IBM, beside the IBM logo. I build agents that act through real tools, and the evaluation that decides whether they ship." src=".github/readme/hero-light.svg" width="100%">
 </picture>
 
 **[heettshahh.com](https://heettshahh.com)** · [LinkedIn](https://linkedin.com/in/heettshahh)
