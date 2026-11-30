@@ -22,7 +22,7 @@
 <linearGradient id="fadeg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff" stop-opacity="1"/></linearGradient>
 <mask id="fade"><rect x="600" width="600" height="360" fill="url(#fadeg)"/></mask></defs>
 <rect x="600" width="600" height="360" fill="url(#grid)" mask="url(#fade)" opacity=".7" class="fade"/>
-<g transform="translate(684,-36.00) scale(18)" fill="#0F62FE"><use href="#ibm" clip-path="url(#b0)"/><use href="#ibm" clip-path="url(#b1)"/><use href="#ibm" clip-path="url(#b2)"/><use href="#ibm" clip-path="url(#b3)"/><use href="#ibm" clip-path="url(#b4)"/><use href="#ibm" clip-path="url(#b5)"/><use href="#ibm" clip-path="url(#b6)"/><use href="#ibm" clip-path="url(#b7)"/>
+<g transform="translate(724,-36.00) scale(18)" fill="#0F62FE"><use href="#ibm" clip-path="url(#b0)"/><use href="#ibm" clip-path="url(#b1)"/><use href="#ibm" clip-path="url(#b2)"/><use href="#ibm" clip-path="url(#b3)"/><use href="#ibm" clip-path="url(#b4)"/><use href="#ibm" clip-path="url(#b5)"/><use href="#ibm" clip-path="url(#b6)"/><use href="#ibm" clip-path="url(#b7)"/>
 <g clip-path="url(#mark)"><rect class="shine" x="26" y="7" width="5" height="10" fill="url(#gl)" transform="translate(0 0)"/></g></g>
 <rect x=".5" y=".5" width="1199" height="359" rx="16" fill="none" stroke="#d8dee4"/>
 <text x="56" y="82" class="mono acc up" font-size="13" font-weight="700" letter-spacing="2.2">SOFTWARE DEVELOPER · IBM</text>
